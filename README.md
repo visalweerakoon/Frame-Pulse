@@ -11,16 +11,16 @@ Frame Pulse is a lightweight system performance overlay tool that displays real 
 - Lightweight and fast performance
 
 ## How to Use
-Run using Python: python main.py
+Run using Python: **FramePulse.py**
 
 
-Or run the executable: FramePulse.exe
+Or run the executable: **FramePulse.exe**
 
 
 After starting, the overlay will automatically appear on all connected monitors.
 
 ## Controls
-F10 Key - Exit Application
+**F10 Key** - Exit Application
 
 Press F10 at any time to close Frame Pulse completely. It safely closes all overlay windows and is the recommended way to exit the application.
 
@@ -30,7 +30,7 @@ Press F10 at any time to close Frame Pulse completely. It safely closes all over
 - screeninfo
 - tkinter (built in)
 
-Install dependencies: pip install psutil screeninfo
+Install dependencies: **pip install psutil screeninfo**
 
 
 ## Notes
